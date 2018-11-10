@@ -9,3 +9,5 @@ Things to do to improve 9V1RS:
 - Other Internet modes: AllStar Link, IRLP, etc.
 - Cross-linking decision and implementation: VHF, UHF, MARTS repeaters, Internet modes
 - Digital mode feasibility (may require additional receivers): D-STAR, NXDN, etc.
+
+Not quite 9V1RS, but related: find and establish a second site, at least for one of the UHF repeaters.
