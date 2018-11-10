@@ -10,6 +10,6 @@ Things to do to improve 9V1RS:
 - If the antenna change doesn't fix the apparent desense problem: understand it and resolve it if possible.
 - Other Internet modes: AllStar Link, IRLP, etc.
 - Cross-linking decision and implementation: VHF, UHF, MARTS repeaters, Internet modes
-- Digital mode feasibility (may require additional receivers): D-STAR, NXDN, etc.
+- Digital mode feasibility (may require additional receivers, think [MMDVM](https://github.com/g4klx/MMDVM)): D-STAR, NXDN, etc.
 
 Not quite 9V1RS, but related: find and establish a second site, at least for one of the UHF repeaters.
