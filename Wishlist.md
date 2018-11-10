@@ -7,7 +7,7 @@ Things to do to improve 9V1RS:
 - 24/365 operation: sort out the ESD (and therefore ELCB tripping) problem so it can stay on around the clock.
 - UHF repeater back on air.
 - SARTS dual-band antenna installed to replace current broadband antenna.
-- If the antenna change doesn't fix it: understand apparent desense problem and resolve it if possible.
+- If the antenna change doesn't fix the apparent desense problem: understand it and resolve it if possible.
 - Other Internet modes: AllStar Link, IRLP, etc.
 - Cross-linking decision and implementation: VHF, UHF, MARTS repeaters, Internet modes
 - Digital mode feasibility (may require additional receivers): D-STAR, NXDN, etc.
