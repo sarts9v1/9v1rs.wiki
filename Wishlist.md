@@ -1,4 +1,4 @@
-(Note that this list is being constructed as a **personal** initiative, not in my capacity as a SARTS council member.)
+(Note that this list is being constructed as a **personal** initiative, not in my capacity as a SARTS council member. I do intend to build a proposal to council around it.)
 
 Things to do to improve 9V1RS:
 
