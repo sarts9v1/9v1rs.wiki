@@ -1,3 +1,5 @@
+(Note that this list is being constructed as a **personal** initiative, not in my capacity as SARTS council member.)
+
 Things to do to improve 9V1RS:
 
 - ~~VHF repeater back on air~~
