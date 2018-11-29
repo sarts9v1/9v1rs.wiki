@@ -32,6 +32,11 @@ arising from the hosting of the Equipment at the Site.
 # Host's Role
 The Equipment is SARTS assets, operated under a license issued by IMDA to SARTS. The Host's involvement is as a party formally co-opted by SARTS Council. All actions within the scope of these terms are to be taken on the understanding that they are ultimately within SARTS responsibility and therefore to occur under the direction and control of SARTS Council.
 
+# Custody
+The Host will make reasonable arrangements to protect the Equipment for as long as it is in his/her custody.
+
+TODO: insurance
+
 # Installation, Maintenance, Modifications
 The Host will install and maintain the Equipment substantially in accordance with the Technical Documentation and particularly in accordance with any declarations made by SARTS to IMDA or specified in IMDA's license to SARTS.
 
@@ -44,11 +49,6 @@ The Host may make modifications which do **not** materially differ from the cont
 It is acknowledged that both the volunteer nature of the Host's involvement and administrative requirements (e.g. for rooftop access) may mean that installation and modification happen over a lengthy period. Where this is the case, the Host will report progress to SARTS Secretary within 30 days of each action.
 
 Where modification renders some part of the equipment idle and SARTS wishes for it to be returned, return will be performed as described under Return of Equipment to SARTS below.
-
-# Custody
-The Host will make reasonable arrangements to protect the Equipment for as long as it is in his/her custody.
-
-TODO: insurance
 
 # Operation
 The Host may take reasonable actions from time to time to sustain the useful operation of the Equipment, including in particular measures to protect the Equipment from:
