@@ -20,6 +20,7 @@ With respect to the equipment, location, and host specified in the co-option dec
 - SARTS, via its Council;
 - The host, plus anyone assisting the host; and
 - users
+
 arising from the hosting of that equipment.
 
 # Guiding Principle
