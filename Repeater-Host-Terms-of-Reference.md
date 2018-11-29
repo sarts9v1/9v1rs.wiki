@@ -38,7 +38,9 @@ Major modifications - meaning those which materially differ from the contents of
 
 The host may make minor modifications - meaning those which do not materially differ from the contents of The Technical Documentation - required to deal with circumstances at the installation site from time to time. The host will notify SARTS Secretary in writing of such changes within 30 days of making them.
 
-It is acknowledged that the volunteer nature of the host's involvement, and administrative requirements (e.g. for rooftop access) may mean that installation and modification happen over a lengthy period. Where this is the case, the host will report progress to SARTS Secretary within 30 days of each action. Where modification renders some part of the equipment idle and SARTS wishes for it to be returned
+It is acknowledged that the volunteer nature of the host's involvement, and administrative requirements (e.g. for rooftop access) may mean that installation and modification happen over a lengthy period. Where this is the case, the host will report progress to SARTS Secretary within 30 days of each action.
+
+Where modification renders some part of the equipment idle and SARTS wishes for it to be returned, return will be performed as described under Return of equipment to SARTS below.
 
 # Decommissioning
 The host may decide to cease hosting the equipment at any time without notice. To do this:
