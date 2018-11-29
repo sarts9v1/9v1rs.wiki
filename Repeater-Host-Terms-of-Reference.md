@@ -1,5 +1,5 @@
 # Status
-- This is a discussion draft, **SARTS has not yet adopted these terms**.
+- This is a discussion draft, **SARTS has not currently adopted these terms**.
 - This draft is currently produced and maintained in my (Roland's) personal capacity, it is not a SARTS document.
 
 # Abstract
