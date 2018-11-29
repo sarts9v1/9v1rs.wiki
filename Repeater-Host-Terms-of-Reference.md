@@ -9,7 +9,9 @@ TODO
 These terms are adopted by SARTS Council under the co-option procedure laid out in Article TODO of the SARTS Constitution. The co-option decision specifies in particular:
 - the Host;
 - the repeater(s) and associated equipment (the Equipment); and
-- the Site.
+- the Site
+
+and includes associated technical documentation, and declarations to/license from IMDA (the Technical Documentation).
 
 # Purpose
 To establish the basis for the hosting of a/some SARTS-owned and -licensed repeater(s) by an individual host.
@@ -30,32 +32,31 @@ arising from the hosting of the Equipment at the Site.
 The Equipment is SARTS assets, operated under a license issued by IMDA to SARTS. The Host's involvement is as a party formally co-opted by SARTS Council. All actions within the scope of these terms are to be taken on the understanding that they are ultimately within SARTS responsibility and therefore to occur under the direction and control of SARTS Council.
 
 # Installation, Maintenance, Modifications
-The Host will install and maintain the Equipment:
-- substantially in accordance with any specifications, design, and supporting documents provided by SARTS, and
-- clearly in accordance with any declarations made by SARTS to IMDA and disclosed to the Host.
-These are jointly The Technical Documentation.
+The Host will install and maintain the Equipment substantially in accordance with the Technical Documentation and particularly in accordance with any declarations made by SARTS to IMDA or specified in IMDA's license to SARTS.
 
-The Host will perform any maintenance specified in The Technical Documentation on substantially the specified schedule and report progress to SARTS Secretary in writing within 30 days of each action.
+The Host will perform any maintenance specified in the Technical Documentation on substantially the specified schedule and report progress to SARTS Secretary in writing within 30 days of each action.
 
-Major modifications - meaning those which materially differ from the contents of The Technical Documentation - may only be made after SARTS Council has issued an updated version of the relevant document to the Host.
+Modifications which materially differ from the contents of the Technical Documentation (Major Modifications) may only be made after SARTS Council has issued an updated version of the relevant document to the Host.
 
-The Host may make minor modifications - meaning those which do **not** materially differ from the contents of The Technical Documentation - required to deal with circumstances at the Site from time to time. The Host will notify SARTS Secretary in writing of such changes within 30 days of making them.
+The Host may make modifications which do **not** materially differ from the contents of The Technical Documentation (Minor Modifications) reasonably required to deal with circumstances at the Site from time to time. The Host will notify SARTS Secretary in writing of such changes within 30 days of making them.
 
-It is acknowledged that the volunteer nature of the Host's involvement, and administrative requirements (e.g. for rooftop access) may mean that installation and modification happen over a lengthy period. Where this is the case, the Host will report progress to SARTS Secretary within 30 days of each action.
+It is acknowledged that both the volunteer nature of the Host's involvement and administrative requirements (e.g. for rooftop access) may mean that installation and modification happen over a lengthy period. Where this is the case, the Host will report progress to SARTS Secretary within 30 days of each action.
 
 Where modification renders some part of the equipment idle and SARTS wishes for it to be returned, return will be performed as described under Return of Equipment to SARTS below.
 
 # Decommissioning
 The Host may decide at any time to cease hosting the Equipment. The Host will notify SARTS Secretary.
 
-SARTS may decide at any time to remove the equipment at any time. SARTS Secretary will notify the Host.
+SARTS may decide at any time to remove the Equipment. SARTS Secretary will notify the Host.
 
 In either case, once notice is given, return will proceed as described under Return of Equipment to SARTS below.
 
 # Return of Equipment to SARTS
-The Host and SARTS will make reasonable efforts to arrange for collection (or - at SARTS option - to accept its delivery at a convenient location) of some/all Equipment to be returned without undue delay.
+The Host and SARTS will make reasonable efforts to arrange without undue delay for collection (or - at SARTS option - to accept its delivery at a convenient location) of Equipment to be returned.
 
-Except where and to the extent that administrative formalities preclude it (e.g. access to an antenna on a rooftop), the entirety of Equipment to be returned is to be returned in one collection/delivery. Where the host has offered to arrange transport, and SARTS has accepted, the host will make reasonable arrangements for the protection of the equipment in transit.
+Except where and to the extent that administrative formalities preclude it (e.g. access to an antenna on a rooftop), the entirety of Equipment to be returned is to be returned in one collection/delivery.
+
+Where the host has offered to arrange transport, and SARTS has accepted, the host will make reasonable arrangements for the protection of the equipment in transit.
 
 # IMDA Access
 The Host will provide any access that IMDA requires under the terms of its license to SARTS.
