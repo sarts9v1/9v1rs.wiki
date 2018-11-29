@@ -8,7 +8,8 @@ TODO
 # Authority
 These terms are adopted by SARTS Council under the co-option procedure laid out in Article TODO of the SARTS Constitution. The co-option decision specifies in particular:
 - the Host;
-- the repeater(s) and associated equipment (the Equipment); and
+- the repeater(s) and associated equipment (the Equipment);
+- any expenses to be reimbursed, including their amount (or means of calculation) and procedure for approval and reimbursement; and
 - the Site
 
 and includes associated technical documentation, and declarations to/license from IMDA (the Technical Documentation).
@@ -44,6 +45,20 @@ It is acknowledged that both the volunteer nature of the Host's involvement and 
 
 Where modification renders some part of the equipment idle and SARTS wishes for it to be returned, return will be performed as described under Return of Equipment to SARTS below.
 
+# Custody
+The Host will make reasonable arrangements to protect the Equipment for as long as it is in his/her custody.
+
+TODO: insurance
+
+# Operation
+The Host may take reasonable actions from time to time to sustain the useful operation of the Equipment, including in particular measures to protect the Equipment from:
+- physical harm; and
+- abuse by individuals (e.g. Users).
+
+At all times the Host is to bear in mind that the Equipment is provided for lawful use by any licensed amateurs wishing to use it (the Users) and therefore to:
+- maintain a professional manner when exercising control on SARTS' behalf; and
+- keep the impact of protective actions on the availability of the Equipment to Users to a reasonable minimum.
+
 # Decommissioning
 The Host may decide at any time to cease hosting the Equipment. The Host will notify SARTS Secretary.
 
@@ -63,8 +78,3 @@ The Host will provide any access that IMDA requires under the terms of its licen
 
 # SARTS Access
 At SARTS' request, the Host will provide access for a SARTS representative to inspect the equipment at a reasonable time, for a reasonable period of time, and with reasonable notice, on up to four occasions per calendar year.
-
-Privileges
-Responsibilities: custody, maintenance, operation
-Expenses: what's covered, approval process
-Assets: SARTS, operated under SARTS license
