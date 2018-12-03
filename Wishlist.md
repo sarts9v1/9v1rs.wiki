@@ -13,3 +13,6 @@ Things to do to improve 9V1RS:
 - Digital mode feasibility (may require additional receivers, think [MMDVM](https://github.com/g4klx/MMDVM)): D-STAR, NXDN, etc.
 
 Not quite 9V1RS, but related: find and establish a second site, at least for one of the UHF repeaters.
+
+TODO: Add details from Darryl's cross-connection plan:
+![](https://rolandturner.com/9v1rs/Darryl_Cross_Connection_Plan.png)
