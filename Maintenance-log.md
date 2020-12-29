@@ -4,3 +4,8 @@
 - Switched back to full power, however we'll need to understand what the actual problem is that gave rise to the decision to lower it.
 - Turned the hourly beacon back on.
 - Turned the CTCSS check back on.
+- While present:
+-- Noted that the poorly terminated cables between the cavities and the radio had been replaced with RG58! Jaya indicates that Siva, Ogie, and others did so perhaps a year ago.
+-- The power supply is still with Ogie for repair.
+-- The Icom FR6000 is with Stephan for integration for digital mode gear.
+-- Apparently Ogie and others visited at some point and altered the tuning of the cavities (perhaps at the same visit as the cable change?).
