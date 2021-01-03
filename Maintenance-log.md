@@ -12,7 +12,7 @@
 - Turned the hourly beacon back on.
 - Turned the CTCSS check back on.
 - While present:
-  - Noted that the poorly terminated cables between the cavities and the radio had been replaced with RG58! Jaya indicates that Siva, Ogie, and others did so perhaps a year ago.
+  - Noted that the poorly terminated cables between the cavities and the radio had been ~~replaced with RG58!~~ reterminated. Jaya indicates that Siva, Ogie, and others did so perhaps a year ago. (Update: Roland had incorrectly remembered that there was previously a heavier cable in use. This is not correct, it's been RG-58 since installation because of the limited gap for the cables to get through.)
   - The power supply is still with Ogie for repair.
   - The Icom FR6000 is with Stephan for integration for digital mode gear.
   - Apparently Ogie and others visited at some point and altered the tuning of the cavities (perhaps at the same visit as the cable change?).
