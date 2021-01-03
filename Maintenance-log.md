@@ -2,7 +2,7 @@
 - Returned to rated power
 
 ## 2020-12-29 (Jaya, night)
-- Varied power several times
+- Varied power several times for testing
 - Left at reduced power output
 
 ## 2020-12-29 (Visit by Roland 9V1RT and Daniel 9V1ZV during the day)
