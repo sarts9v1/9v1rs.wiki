@@ -1,3 +1,9 @@
+## 2021-01-10 (~5PM)
+- Removed repeater and filter cavities from service. Delivered to Jeff 9V1AS for testing and recalibration.
+
+## 2021-01-03 (evening)
+- Verified during afternoon net that operating at rated power was causing widespread desense problems. Returned to reduced power.
+
 ## 2020-12-30 (Jaya, afternoon)
 - Returned to rated power
 
