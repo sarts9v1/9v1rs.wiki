@@ -1,3 +1,14 @@
+## 2020-02-01 20:55
+- Daniel realised that although the transmitter is capable of 50W, that's for intermittent use only. It's only rated for 25W at 100% duty cycle, as during a net or ragchew.
+- Jaya lowered power to Low 2 (25W)
+
+## 2020-02-01
+- Visit by Daniel 9V1ZW to improve reflected power to enable return to normal service. ([write up](https://forum.tsebi.com/viewtopic.php?p=2849&sid=337ad1b59189f6d97dd4a0be90ed7ce7#p2849))
+
+## 2021-01-24 (~2PM)
+- Returned repeater and filter cavities to service.
+- Observed very clear receive, but transmitter overheating. Left at Low 1 (5W) output power.
+
 ## 2021-01-10 (~5PM)
 - Removed repeater and filter cavities from service. Delivered to Jeff 9V1AS for testing and recalibration.
 
