@@ -1,8 +1,14 @@
-## 2020-02-01 20:55
+## 2021-02-07
+- 2m net at 16:00 as usual
+- EchoLink users could hear RF audio, could key the repeater, but could not be heard. Hopefully this is just another corroded connector.
+- The TX light was flashing, meaning that the TX was lowering its power to protect itself during the net, and Jaya reports that it's too hot to touch.
+- I'll arrange a visit in the near future to explore both issues.
+
+## 2021-02-01 20:55
 - Daniel realised that although the transmitter is capable of 50W, that's for intermittent use only. It's only rated for 25W at 100% duty cycle, as during a net or ragchew.
 - Jaya lowered power to Low 2 (25W)
 
-## 2020-02-01
+## 2021-02-01
 - Visit by Daniel 9V1ZW to improve reflected power to enable return to normal service. ([write up](https://forum.tsebi.com/viewtopic.php?p=2849&sid=337ad1b59189f6d97dd4a0be90ed7ce7#p2849))
 
 ## 2021-01-24 (~2PM)
