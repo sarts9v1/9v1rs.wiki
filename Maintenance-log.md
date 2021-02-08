@@ -1,3 +1,13 @@
+## 2021-02-08 (Daniel)
+- While checking the cables - it was observed that the flange screw for the TX N-connector was very loose and the whole connector was rattling.
+- If this was the case, there is a likelihood that the TX finals was seeing bad SWR while we are not because we're measuring after the connector.
+- This was rectified and several other loose fasteners tightened.
+- After this, a 25W 100% duty-cycle TX into dummy load test was done and temperatures monitored.
+- As expected, the unit would warm up over time and stabilized around the 30-minute mark. While hot to the touch, it was still bearable (didn't bring thermometer). The test continued until 45-minutes without the temperature rising any further and at no point did the current change from the nominal 7A, nor did the TX LED blink.
+
+## 2021-02-07 (Late) (Daniel)
+- Just did a test - at 25W high duty-cycle, we were able to keep running the repeater for about 35-minutes with the temperature going from ambient to about 80+ degrees-C in about 25-minutes. After that the temperature seems to stabilize and stays at this temperature for another 10-minutes or so before the power starts cutting back.
+
 ## 2021-02-07
 - 2m net at 16:00 as usual
 - EchoLink users could hear RF audio, could key the repeater, but could not be heard. Hopefully this is just another corroded connector.
