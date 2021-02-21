@@ -1,3 +1,10 @@
+## 2021-02-21 (Roland)
+- Once again EchoLink was keying TX but no audio was getting through.
+- Cleaned both ends of the RigBlaster plus <-> TRX microphone cable and the RBP socket. Nothing changed.
+- Cleaned the RBP end of the cable from the Sound Blaster and the socket. This resolved the problem.
+- This points to a broader problem with corrosion which may warrant a change in approach to most of the connections here.
+- Also cleaned the Sound Blaster end of the cable to the RBP and socket, both ends of the RX -> Sound Blaster cable and both sockets, and the DE-9 plug and socket in the RBP.
+
 ## 2021-02-08 (Daniel)
 - While checking the cables - it was observed that the flange screw for the TX N-connector was very loose and the whole connector was rattling.
 - If this was the case, there is a likelihood that the TX finals was seeing bad SWR while we are not because we're measuring after the connector.
