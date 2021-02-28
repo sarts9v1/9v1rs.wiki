@@ -1,3 +1,12 @@
+## 2021-02-28 (discussion with Jaya)
+- A friend visited last night and helped lift the duplexer in.
+- Jaya cleaned the TX connector.
+- The duplexer was returned to its usual location.
+- The repeater is working normally again.
+
+## 2021-02-26 (discussion with Jaya)
+- Incoming calls can be heard, but no-one can hear transmissions from EchoLink, via the local microphone, or relayed from RX.
+
 ## 2021-02-21 (Roland)
 - Once again EchoLink was keying TX but no audio was getting through.
 - Cleaned both ends of the RigBlaster plus <-> TRX microphone cable and the RBP socket. Nothing changed.
