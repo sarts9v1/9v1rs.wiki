@@ -1,3 +1,6 @@
+## 2021-03-02 (Roland)
+- Replaced all svxlink sound files with zero length files in order to prevent spoken announcements of connection/disconnection. (Note that this does not prevent TX keying on those events, it just skips the spoken announcement.)
+
 ## 2021-02-28 (discussion with Jaya)
 - A friend visited last night and helped lift the duplexer in.
 - Jaya cleaned the TX connector.
